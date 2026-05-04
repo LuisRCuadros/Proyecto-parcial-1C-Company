@@ -17,33 +17,33 @@ Este producto de datos transforma un pipeline de MLOps en una herramienta de tom
 
 ```text
 ├── artifacts/
-│	└── modelo_final.pkl				# Modelo XGBoost entrenado
+│	└── modelo_final.pkl				  # Modelo XGBoost entrenado
 │	infrastructure/         			# Infraestructura como Código (IaC)
-│   └── ecs-fargate-app.yaml			        # CloudFormation: ECS, Fargate, ECR, Load Balancer
-├── src/                    			        # Código fuente del Producto de Datos
-│   ├── app/                			        # Aplicación de Streamlit
-│   │   ├── app.py         				# Punto de entrada de la UI
-│   │   └── config.toml     			        # Configuración de streamlit
-│   ├── data/						# Dataset de entrenamiento y prueba
-│	│	├── sales_train.csv       		# Punto de entrada de la UI
-│	│	└── test.csv	               	        # Scripts de ETL y limpieza de datos
-│   └── models/						# Modelo ML
+│   └── ecs-fargate-app.yaml		# CloudFormation: ECS, Fargate, ECR, Load Balancer
+├── src/                    		# Código fuente del Producto de Datos
+│   ├── app/                		# Aplicación de Streamlit
+│   │   ├── app.py         			# Punto de entrada de la UI
+│   │   └── config.toml     		# Configuración de streamlit
+│   ├── data/						        # Dataset de entrenamiento y prueba
+│	│	├── sales_train.csv       	# Punto de entrada de la UI
+│	│	└── test.csv	              # Scripts de ETL y limpieza de datos
+│   └── models/						      # Modelo ML
 │		├── inference
-│		│	└── inference.py 		# Script para inferencia
+│		│	└── inference.py 		      # Script para inferencia
 │		├── preprocessing
 │		│	├── build_and_push.sh  		# Script para construir y subir una imagen Docker a ECR.
-│		│	├── Dockerfile			# Imagen Docker
-│		│	├──	merge-dataframe.py 	# Prepara el dataset de pruebas en el formato necesario para hacer inferencia.
+│		│	├── Dockerfile			      # Imagen Docker
+│		│	├──	merge-dataframe.py    # Prepara el dataset de pruebas en el formato necesario para hacer inferencia.
 │		│ 	└── preprocessing.py 		# Prepara el dataset de entrenamiento para ser usado por XGBoost.
 │		├── train
-│		│	└── train.py   			# Script de entrenamiento		
-│		└── orchestation.ipynb     		# Notebook de orquestación de los modelos de ML.
-├── docs/                 				# Diagramas de arquitectura y ERD para el README
-├── docker/                 			        # Archivos para la construcción de imágenes
-│   └── Dockerfile          			        # Definición del contenedor para ECR
-├── requirements.txt        			        # Dependencias de Python
-├── reporte.pdf		              		        # Reporte detallado del POC solicitado
-└── README.md               			        # Documento ejecutivo principal
+│		│	└── train.py   			      # Script de entrenamiento		
+│		└── orchestation.ipynb     	# Notebook de orquestación de los modelos de ML.
+├── docs/                 			# Diagramas de arquitectura y ERD para el README
+├── docker/                 		# Archivos para la construcción de imágenes
+│   └── Dockerfile          		# Definición del contenedor para ECR
+├── requirements.txt        		# Dependencias de Python
+├── reporte.pdf		              # Reporte detallado del POC solicitado
+└── README.md               		# Documento ejecutivo principal
 ```
 ---
 
