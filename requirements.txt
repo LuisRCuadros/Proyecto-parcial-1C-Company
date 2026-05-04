@@ -1,0 +1,8 @@
+streamlit
+pandas
+boto3
+pyarrow
+sqlalchemy
+psycopg2-binary
+plotly
+great-tables
